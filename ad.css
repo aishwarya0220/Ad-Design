@@ -1,0 +1,25 @@
+body {
+    font-family: font-style;
+    font-size: 20px;
+    font-size: xx-large;
+}
+
+@font-face {
+    src: url("font.otf");
+    font-family: font-style;
+}
+
+.ad {
+    width: 800px;
+    height: 400px;
+    background: rgb(106, 196, 173);
+    text-align: center;
+    border: 1px green dotted;
+    
+}
+
+.trap {
+    border: 4px yellow solid;
+    padding: 10px 10px 5px 10px;
+    background-color: blueviolet;
+}
